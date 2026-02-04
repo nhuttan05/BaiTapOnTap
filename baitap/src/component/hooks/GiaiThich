@@ -1,0 +1,11 @@
+1. useState là cơ bản nhất, đóng vai trò như một bộ nhớ tạm để lưu trữ dữ liệu và tự động cập nhật lại giao diện mỗi khi dữ liệu đó thay đổi.
+
+2. useEffect dùng để xử lý các việc bên lề như gọi dữ liệu từ máy chủ, đăng ký sự kiện hoặc thay đổi tiêu đề trang ngay sau khi giao diện đã hiển thị xong.
+
+3. useReducer giúp quản lý dữ liệu khi chúng bắt đầu trở nên phức tạp với nhiều logic thay đổi đan xen, thông qua các câu lệnh cụ thể thay vì sửa trực tiếp như useState.
+
+4. useRef giống như một cánh tay giúp bạn chạm trực tiếp vào các phần tử HTML như ô nhập liệu hoặc lưu lại những giá trị mà khi thay đổi sẽ không làm giao diện bị load lại.
+
+5. useMemo sẽ ghi nhớ kết quả của những phép tính nặng nề để không phải tính lại từ đầu mỗi khi component render, trừ khi dữ liệu đầu vào thực sự thay đổi.
+
+6. useCallback giúp giữ cố định một hàm nào đó trong bộ nhớ để tránh việc tạo mới hàm liên tục gây lãng phí tài nguyên và làm các thành phần con bị load lại vô ích.
